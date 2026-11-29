@@ -5,6 +5,15 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.18 / Android 1.11.15 – November 29, 2026
+
+**Boards that hang up on "Connection reset by host"**
+- Some telnet boards (often old computers behind a modem-style network bridge) hang up at once if the caller says anything before they do. DialComm normally starts a telnet call by offering its options (terminal type, screen size), which Synchronet, Mystic and most BBSes expect, so those boards answered with "Connection reset by host" while Windows telnet, which stays quiet, got in.
+- Now, if a telnet call is reset within a few seconds, before the BBS has sent anything, DialComm says so and calls once more, this time letting the BBS speak first. When that works it is remembered for that BBS, so the next call goes straight in.
+- The choice is also in the Connection Directory: edit a BBS → Connection → **Telnet start**: "Offer options at once (standard)" or "Wait for the BBS to speak first".
+
+---
+
 ## Windows, Mac and Linux 1.9.17 / Android 1.11.14 – November 29, 2026
 
 **25 more BBSes in the Connection Directory**

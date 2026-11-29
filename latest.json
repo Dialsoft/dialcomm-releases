@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.17",
-    "file": "DialComm-1.9.17-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Setup.exe",
-    "portableFile": "DialComm-1.9.17-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
-    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
+    "version": "1.9.18",
+    "file": "DialComm-1.9.18-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.18/DialComm-1.9.18-Setup.exe",
+    "portableFile": "DialComm-1.9.18-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.18/DialComm-1.9.18-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.18",
+    "notes": "Some telnet boards (often old computers behind a modem-style…\nNow, if a telnet call is reset within a few seconds, before the BBS…\nThe choice is also in the Connection Directory"
   },
   "mac": {
-    "version": "1.9.17",
-    "file": "DialComm-1.9.17-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
-    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
+    "version": "1.9.18",
+    "file": "DialComm-1.9.18-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.18/DialComm-1.9.18-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.18",
+    "notes": "Some telnet boards (often old computers behind a modem-style…\nNow, if a telnet call is reset within a few seconds, before the BBS…\nThe choice is also in the Connection Directory"
   },
   "linux": {
-    "version": "1.9.17",
-    "file": "DialComm-1.9.17-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Linux.AppImage",
-    "debFile": "DialComm-1.9.17-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
-    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
+    "version": "1.9.18",
+    "file": "DialComm-1.9.18-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.18/DialComm-1.9.18-Linux.AppImage",
+    "debFile": "DialComm-1.9.18-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.18/DialComm-1.9.18-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.18",
+    "notes": "Some telnet boards (often old computers behind a modem-style…\nNow, if a telnet call is reset within a few seconds, before the BBS…\nThe choice is also in the Connection Directory"
   },
   "android": {
-    "version": "1.11.14",
-    "file": "DialComm-1.11.14.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.14/DialComm-1.11.14.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.14",
-    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
+    "version": "1.11.15",
+    "file": "DialComm-1.11.15.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.15/DialComm-1.11.15.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.15",
+    "notes": "Some telnet boards (often old computers behind a modem-style…\nNow, if a telnet call is reset within a few seconds, before the BBS…\nThe choice is also in the Connection Directory"
   }
 }
