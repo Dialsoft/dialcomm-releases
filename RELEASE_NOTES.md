@@ -5,6 +5,14 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.19 / Android 1.11.16 – November 29, 2026
+
+**New versions are seen sooner**
+- Right after a release, GitHub's download server could still hand out its old copy of the "what's newest" file for up to 5 minutes, so Check for Updates said you were up to date. DialComm now also asks GitHub directly, which is current at once, and believes whichever answer is newer.
+- The automatic check no longer waits a whole day: it runs when DialComm starts and every few hours while it runs. Choose how often in Setup → System → Window → Updates, **Look every** 1, 4 (standard), 12 or 24 hours. It still only speaks up when there's a new version you haven't skipped.
+
+---
+
 ## Windows, Mac and Linux 1.9.18 / Android 1.11.15 – November 29, 2026
 
 **Boards that hang up on "Connection reset by host"**
