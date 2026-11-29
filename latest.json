@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.19",
-    "file": "DialComm-1.9.19-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.19/DialComm-1.9.19-Setup.exe",
-    "portableFile": "DialComm-1.9.19-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.19/DialComm-1.9.19-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.19",
-    "notes": "Right after a release, GitHub's download server could still hand…\nThe automatic check no longer waits a whole day"
+    "version": "1.9.20",
+    "file": "DialComm-1.9.20-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.20/DialComm-1.9.20-Setup.exe",
+    "portableFile": "DialComm-1.9.20-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.20/DialComm-1.9.20-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.20",
+    "notes": "DialComm now lets the BBS speak first\nPer BBS in the Connection Directory (edit → Connection → Telnet start)\nDigitalDial"
   },
   "mac": {
-    "version": "1.9.19",
-    "file": "DialComm-1.9.19-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.19/DialComm-1.9.19-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.19",
-    "notes": "Right after a release, GitHub's download server could still hand…\nThe automatic check no longer waits a whole day"
+    "version": "1.9.20",
+    "file": "DialComm-1.9.20-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.20/DialComm-1.9.20-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.20",
+    "notes": "DialComm now lets the BBS speak first\nPer BBS in the Connection Directory (edit → Connection → Telnet start)\nDigitalDial"
   },
   "linux": {
-    "version": "1.9.19",
-    "file": "DialComm-1.9.19-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.19/DialComm-1.9.19-Linux.AppImage",
-    "debFile": "DialComm-1.9.19-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.19/DialComm-1.9.19-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.19",
-    "notes": "Right after a release, GitHub's download server could still hand…\nThe automatic check no longer waits a whole day"
+    "version": "1.9.20",
+    "file": "DialComm-1.9.20-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.20/DialComm-1.9.20-Linux.AppImage",
+    "debFile": "DialComm-1.9.20-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.20/DialComm-1.9.20-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.20",
+    "notes": "DialComm now lets the BBS speak first\nPer BBS in the Connection Directory (edit → Connection → Telnet start)\nDigitalDial"
   },
   "android": {
-    "version": "1.11.16",
-    "file": "DialComm-1.11.16.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.16/DialComm-1.11.16.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.16",
-    "notes": "Right after a release, GitHub's download server could still hand…\nThe automatic check no longer waits a whole day"
+    "version": "1.11.17",
+    "file": "DialComm-1.11.17.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.17/DialComm-1.11.17.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.17",
+    "notes": "DialComm now lets the BBS speak first\nPer BBS in the Connection Directory (edit → Connection → Telnet start)\nDigitalDial"
   }
 }

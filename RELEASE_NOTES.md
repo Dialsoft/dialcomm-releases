@@ -5,6 +5,15 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.20 / Android 1.11.17 – November 29, 2026
+
+**Telnet calls start the way other BBS clients do**
+- DialComm now lets the BBS speak first. It answers whatever the BBS asks, then offers its own options (terminal type, screen size, 8-bit) once the BBS has sent something, or after 3 seconds if the BBS says nothing, for boards that wait for the caller. Boards that hung up on a caller who spoke first, such as DigitalDial, now connect on the first try with no retry, while Synchronet, Mystic and the rest work as before.
+- Per BBS in the Connection Directory (edit → Connection → **Telnet start**): "Let the BBS speak first" (standard, with **Offer after** _n_ seconds of silence, 3 as standard), "Offer options at once" (the old way) or "Never offer, only answer" (like Windows telnet). If a board still hangs up right after DialComm offers its options, DialComm calls again with "Never offer" by itself and sets it for that BBS when it works.
+- **DigitalDial** (DigitalDial.homeunix.com, port 2300) is added to the Connection Directory.
+
+---
+
 ## Windows, Mac and Linux 1.9.19 / Android 1.11.16 – November 29, 2026
 
 **New versions are seen sooner**
