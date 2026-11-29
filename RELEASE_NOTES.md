@@ -5,6 +5,15 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.17 / Android 1.11.14 – November 29, 2026
+
+**25 more BBSes in the Connection Directory**
+- Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy, ANET, Hard Drive Cafe, Phantom BBS, Taco Pronto, Lunatics Unleashed, Upsidedown Magic, The Gate, 8 Bit Boys, Quantum Wormhole, Air And Wave, Federation Apocalypse, Morgs Place, Kernel Fortress, FutureLand, CCX BBS, The Penalty Box and HeXeD are added right after the featured BBSes at the top, each with its sysop's name in the notes.
+- Land of the Lost, Jungle BBS and Vertrauen were already in the list; they keep your settings and call history and only get the sysop's name if their notes are empty.
+- Existing directories get the new boards once, and nothing you already have is changed or duplicated. New installs start with all of them.
+
+---
+
 ## Windows, Mac and Linux 1.9.16 / Android 1.11.13 – November 28, 2026
 
 **Screen-size query in RIP mode** (requested by Skip Thompson)

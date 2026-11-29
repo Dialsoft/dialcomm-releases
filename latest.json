@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.16",
-    "file": "DialComm-1.9.16-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.16/DialComm-1.9.16-Setup.exe",
-    "portableFile": "DialComm-1.9.16-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.16/DialComm-1.9.16-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.16",
-    "notes": "A BBS can ask how many text lines your screen has with ESC P $ q t…\nRIP mode also answers the column count\nOther ESC P, ESC ] and ESC _ strings a board sends in RIP mode are…"
+    "version": "1.9.17",
+    "file": "DialComm-1.9.17-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Setup.exe",
+    "portableFile": "DialComm-1.9.17-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
+    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
   },
   "mac": {
-    "version": "1.9.16",
-    "file": "DialComm-1.9.16-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.16/DialComm-1.9.16-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.16",
-    "notes": "A BBS can ask how many text lines your screen has with ESC P $ q t…\nRIP mode also answers the column count\nOther ESC P, ESC ] and ESC _ strings a board sends in RIP mode are…"
+    "version": "1.9.17",
+    "file": "DialComm-1.9.17-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
+    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
   },
   "linux": {
-    "version": "1.9.16",
-    "file": "DialComm-1.9.16-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.16/DialComm-1.9.16-Linux.AppImage",
-    "debFile": "DialComm-1.9.16-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.16/DialComm-1.9.16-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.16",
-    "notes": "A BBS can ask how many text lines your screen has with ESC P $ q t…\nRIP mode also answers the column count\nOther ESC P, ESC ] and ESC _ strings a board sends in RIP mode are…"
+    "version": "1.9.17",
+    "file": "DialComm-1.9.17-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Linux.AppImage",
+    "debFile": "DialComm-1.9.17-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.17/DialComm-1.9.17-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.17",
+    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
   },
   "android": {
-    "version": "1.11.13",
-    "file": "DialComm-1.11.13.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.13/DialComm-1.11.13.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.13",
-    "notes": "A BBS can ask how many text lines your screen has with ESC P $ q t…\nRIP mode also answers the column count\nOther ESC P, ESC ] and ESC _ strings a board sends in RIP mode are…"
+    "version": "1.11.14",
+    "file": "DialComm-1.11.14.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.14/DialComm-1.11.14.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.14",
+    "notes": "Holdfast, Bottomless Abyss, 20 For Beers, Danger Bay, Too Lazy,…\nLand of the Lost, Jungle BBS and Vertrauen were already in the…\nExisting directories get the new boards once, and nothing you…"
   }
 }
