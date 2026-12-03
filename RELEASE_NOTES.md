@@ -5,6 +5,14 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.21 / Android 1.11.18 – December 1, 2026
+
+**Smooth game controls**
+- When a BBS game asks for it, DialComm reports the arrow keys and Space going **down** and coming back **up**, instead of typing them with the keyboard's auto-repeat (which pauses before it starts, then stutters). Games then move smoothly for exactly as long as you hold a key: RipscoutBBS uses it for Sea Wolf, Cone Blaster, Spoke Breaker, Block Drop, Turbo Lap and Ripscout Realms.
+- It's switched on and off by the game (ESC [ ? 7727 h / l), so typing everywhere else is unchanged. Switching to another window lets go of any held keys.
+
+---
+
 ## Windows, Mac and Linux 1.9.20 / Android 1.11.17 – November 29, 2026
 
 **Telnet calls start the way other BBS clients do**
