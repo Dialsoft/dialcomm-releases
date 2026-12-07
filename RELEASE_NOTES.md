@@ -5,6 +5,13 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.22 / Android 1.11.19 – December 7, 2026
+
+**Name a BBS when Quick Dial saves it**
+- In Quick Dial, ticking **Save it in the Connection Directory** now shows a **Name** box, so the BBS is saved as, say, "Jungle BBS" instead of its address. Leave it blank to use the address, as before. You can still rename it later in the Connection Directory.
+
+---
+
 ## Windows, Mac and Linux 1.9.21 / Android 1.11.18 – December 1, 2026
 
 **Smooth game controls**

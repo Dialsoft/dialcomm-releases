@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.21",
-    "file": "DialComm-1.9.21-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.21/DialComm-1.9.21-Setup.exe",
-    "portableFile": "DialComm-1.9.21-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.21/DialComm-1.9.21-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.21",
-    "notes": "When a BBS game asks for it, DialComm reports the arrow keys and…\nIt's switched on and off by the game (ESC [ ? 7727 h / l), so…"
+    "version": "1.9.22",
+    "file": "DialComm-1.9.22-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Setup.exe",
+    "portableFile": "DialComm-1.9.22-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
+    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
   },
   "mac": {
-    "version": "1.9.21",
-    "file": "DialComm-1.9.21-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.21/DialComm-1.9.21-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.21",
-    "notes": "When a BBS game asks for it, DialComm reports the arrow keys and…\nIt's switched on and off by the game (ESC [ ? 7727 h / l), so…"
+    "version": "1.9.22",
+    "file": "DialComm-1.9.22-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
+    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
   },
   "linux": {
-    "version": "1.9.21",
-    "file": "DialComm-1.9.21-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.21/DialComm-1.9.21-Linux.AppImage",
-    "debFile": "DialComm-1.9.21-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.21/DialComm-1.9.21-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.21",
-    "notes": "When a BBS game asks for it, DialComm reports the arrow keys and…\nIt's switched on and off by the game (ESC [ ? 7727 h / l), so…"
+    "version": "1.9.22",
+    "file": "DialComm-1.9.22-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Linux.AppImage",
+    "debFile": "DialComm-1.9.22-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
+    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
   },
   "android": {
-    "version": "1.11.18",
-    "file": "DialComm-1.11.18.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.18/DialComm-1.11.18.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.18",
-    "notes": "When a BBS game asks for it, DialComm reports the arrow keys and…\nIt's switched on and off by the game (ESC [ ? 7727 h / l), so…"
+    "version": "1.11.19",
+    "file": "DialComm-1.11.19.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.19/DialComm-1.11.19.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.19",
+    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
   }
 }
