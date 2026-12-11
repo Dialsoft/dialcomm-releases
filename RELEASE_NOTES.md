@@ -5,6 +5,17 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.23 / Android 1.11.20 – December 10, 2026
+
+**Chinese, Japanese and Korean BBSes (the boards FQTerm and PCMan are used for)**
+- New **Text encoding** for each BBS (Connection Directory → Terminal) and in Setup: PC (CP437, standard), UTF-8, **Chinese Simplified (GBK / GB18030)** for boards like SMTH (newsmth.net), **Chinese Traditional (Big5)** for boards like PTT (ptt.cc), **Japanese (Shift-JIS)** and **Korean (EUC-KR)**.
+- Their characters take two columns, as those boards expect, and are drawn with your computer's own fonts. Box lines (─│┌ ═║╔ ━┃┏) and block shading (▁▂▃▄▅▆▇█) are drawn exactly, so menus and art join up, and "two-colour" characters in Chinese BBS art (a different colour on each half) show both colours.
+- Type Chinese, Japanese or Korean with your computer's input method (Microsoft Pinyin, Bopomofo, Japanese IME...) or your phone's keyboard; DialComm sends it in the board's encoding.
+- Copy, paste and text captures keep the characters.
+- UTF-8 boards (and the xterm and Linux emulations) now show every language and emoji too, instead of "?" for anything outside the PC character set.
+
+---
+
 ## Windows, Mac and Linux 1.9.22 / Android 1.11.19 – December 7, 2026
 
 **Name a BBS when Quick Dial saves it**

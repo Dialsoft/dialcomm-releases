@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.22",
-    "file": "DialComm-1.9.22-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Setup.exe",
-    "portableFile": "DialComm-1.9.22-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
-    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
+    "version": "1.9.23",
+    "file": "DialComm-1.9.23-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Setup.exe",
+    "portableFile": "DialComm-1.9.23-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
+    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
   },
   "mac": {
-    "version": "1.9.22",
-    "file": "DialComm-1.9.22-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
-    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
+    "version": "1.9.23",
+    "file": "DialComm-1.9.23-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
+    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
   },
   "linux": {
-    "version": "1.9.22",
-    "file": "DialComm-1.9.22-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Linux.AppImage",
-    "debFile": "DialComm-1.9.22-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.22/DialComm-1.9.22-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.22",
-    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
+    "version": "1.9.23",
+    "file": "DialComm-1.9.23-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Linux.AppImage",
+    "debFile": "DialComm-1.9.23-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
+    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
   },
   "android": {
-    "version": "1.11.19",
-    "file": "DialComm-1.11.19.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.19/DialComm-1.11.19.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.19",
-    "notes": "In Quick Dial, ticking Save it in the Connection Directory now…"
+    "version": "1.11.20",
+    "file": "DialComm-1.11.20.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.20/DialComm-1.11.20.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.20",
+    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
   }
 }
