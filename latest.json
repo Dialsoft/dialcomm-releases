@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.23",
-    "file": "DialComm-1.9.23-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Setup.exe",
-    "portableFile": "DialComm-1.9.23-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
-    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
+    "version": "1.9.24",
+    "file": "DialComm-1.9.24-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Setup.exe",
+    "portableFile": "DialComm-1.9.24-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
+    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
   },
   "mac": {
-    "version": "1.9.23",
-    "file": "DialComm-1.9.23-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
-    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
+    "version": "1.9.24",
+    "file": "DialComm-1.9.24-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
+    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
   },
   "linux": {
-    "version": "1.9.23",
-    "file": "DialComm-1.9.23-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Linux.AppImage",
-    "debFile": "DialComm-1.9.23-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.23/DialComm-1.9.23-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.23",
-    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
+    "version": "1.9.24",
+    "file": "DialComm-1.9.24-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Linux.AppImage",
+    "debFile": "DialComm-1.9.24-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
+    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
   },
   "android": {
-    "version": "1.11.20",
-    "file": "DialComm-1.11.20.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.20/DialComm-1.11.20.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.20",
-    "notes": "New Text encoding for each BBS\nTheir characters take two columns, as those boards expect, and are…\nType Chinese, Japanese or Korean with your computer's input method…\nCopy, paste and text captures keep the characters\nUTF-8 boards (and the xterm and Linux emulations) now show every…"
+    "version": "1.11.21",
+    "file": "DialComm-1.11.21.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.21/DialComm-1.11.21.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.21",
+    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
   }
 }

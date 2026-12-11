@@ -5,6 +5,18 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.24 / Android 1.11.21 – December 11, 2026
+
+**Security review and updates**
+- **Electron 45.7.0**, the built-in Chrome engine DialComm runs on, with the latest Chrome security fixes; and newer versions of the tools DialComm is built with.
+- **Scripts can't be slipped in.** DialComm's window now only runs its own program files: even if text from a BBS ever reached the window as HTML, it couldn't run as a script.
+- **Links:** only web links and email addresses ever open outside DialComm (never files, programs or other apps' links), and DialComm's window can't be navigated away to another page.
+- **Downloads (Windows):** files a BBS sends now carry the same "from the Internet" mark web browsers add, so SmartScreen checks a program before it runs and Office opens documents in Protected View. (Setup → Transfer Protocol, on by default.)
+- **File names from a BBS** can't be Windows device names (CON, NUL, COM1...), end in dots or spaces, or be absurdly long; RIPscrip file requests can't reach the folder above DialComm's RIP and Icons folders.
+- **Limits** so a BBS can't fill your disk or memory: each BBS's file cache (SyncTERM sounds and pictures) is capped at 100 MB (Setup → Terminal Display, **BBS file cache**), RIPscrip variables at 500, and pictures at a sensible size.
+
+---
+
 ## Windows, Mac and Linux 1.9.23 / Android 1.11.20 – December 10, 2026
 
 **Chinese, Japanese and Korean BBSes (the boards FQTerm and PCMan are used for)**
