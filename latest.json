@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.24",
-    "file": "DialComm-1.9.24-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Setup.exe",
-    "portableFile": "DialComm-1.9.24-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
-    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
+    "version": "1.9.25",
+    "file": "DialComm-1.9.25-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Setup.exe",
+    "portableFile": "DialComm-1.9.25-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
+    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
   },
   "mac": {
-    "version": "1.9.24",
-    "file": "DialComm-1.9.24-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
-    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
+    "version": "1.9.25",
+    "file": "DialComm-1.9.25-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
+    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
   },
   "linux": {
-    "version": "1.9.24",
-    "file": "DialComm-1.9.24-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Linux.AppImage",
-    "debFile": "DialComm-1.9.24-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.24/DialComm-1.9.24-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.24",
-    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
+    "version": "1.9.25",
+    "file": "DialComm-1.9.25-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Linux.AppImage",
+    "debFile": "DialComm-1.9.25-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
+    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
   },
   "android": {
-    "version": "1.11.21",
-    "file": "DialComm-1.11.21.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.21/DialComm-1.11.21.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.21",
-    "notes": "Electron 45.7.0\nScripts can't be slipped in\nLinks\nDownloads\nFile names from a BBS\nLimits"
+    "version": "1.11.22",
+    "file": "DialComm-1.11.22.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.22/DialComm-1.11.22.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.22",
+    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
   }
 }

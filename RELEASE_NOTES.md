@@ -5,6 +5,13 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.25 / Android 1.11.22 – December 13, 2026
+
+**A BBS set to ANSI stays ANSI**
+- When a board asked "can you do RIPscrip?" (as MajorBBS / Worldgroup boards like Jungle BBS do), DialComm answered yes and switched to RIPscrip even if that BBS's Directory entry was set to ANSI BBS. Now an emulation picked in the Directory entry always wins; only entries on "Use Setup default" (and Quick Dial calls) switch to RIPscrip when a board offers it.
+
+---
+
 ## Windows, Mac and Linux 1.9.24 / Android 1.11.21 – December 11, 2026
 
 **Security review and updates**
