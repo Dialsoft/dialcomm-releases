@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.25",
-    "file": "DialComm-1.9.25-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Setup.exe",
-    "portableFile": "DialComm-1.9.25-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
-    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
+    "version": "1.9.26",
+    "file": "DialComm-1.9.26-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.26/DialComm-1.9.26-Setup.exe",
+    "portableFile": "DialComm-1.9.26-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.26/DialComm-1.9.26-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.26",
+    "notes": "Android 1.11.21 and 1.11.22 opened to an empty gray screen with a…\nOn a phone turned sideways, the welcome guide fits the screen, so…\n"
   },
   "mac": {
-    "version": "1.9.25",
-    "file": "DialComm-1.9.25-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
-    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
+    "version": "1.9.26",
+    "file": "DialComm-1.9.26-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.26/DialComm-1.9.26-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.26",
+    "notes": "Android 1.11.21 and 1.11.22 opened to an empty gray screen with a…\nOn a phone turned sideways, the welcome guide fits the screen, so…\n"
   },
   "linux": {
-    "version": "1.9.25",
-    "file": "DialComm-1.9.25-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Linux.AppImage",
-    "debFile": "DialComm-1.9.25-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.25/DialComm-1.9.25-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.25",
-    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
+    "version": "1.9.26",
+    "file": "DialComm-1.9.26-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.26/DialComm-1.9.26-Linux.AppImage",
+    "debFile": "DialComm-1.9.26-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.26/DialComm-1.9.26-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.26",
+    "notes": "Android 1.11.21 and 1.11.22 opened to an empty gray screen with a…\nOn a phone turned sideways, the welcome guide fits the screen, so…\n"
   },
   "android": {
-    "version": "1.11.22",
-    "file": "DialComm-1.11.22.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.22/DialComm-1.11.22.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.22",
-    "notes": "When a board asked \"can you do RIPscrip?\" (as MajorBBS / Worldgroup…"
+    "version": "1.11.23",
+    "file": "DialComm-1.11.23.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.23/DialComm-1.11.23.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.23",
+    "notes": "Android 1.11.21 and 1.11.22 opened to an empty gray screen with a…\nOn a phone turned sideways, the welcome guide fits the screen, so…\n"
   }
 }

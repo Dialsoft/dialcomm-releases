@@ -5,6 +5,15 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.26 / Android 1.11.23 – December 18, 2026
+
+**Android: the app starts properly again**
+- Android 1.11.21 and 1.11.22 opened to an empty gray screen with a small black box and blank menus. The security changes in 1.11.21 changed how the window loads its program, and the phone version wasn't updated to match, so its program never started. Fixed, and the phone build now checks for this and refuses to publish a version that can't start.
+- On a phone turned sideways, the welcome guide fits the screen, so its buttons aren't cut off.
+- (Windows, Mac and Linux: no changes.)
+
+---
+
 ## Windows, Mac and Linux 1.9.25 / Android 1.11.22 – December 13, 2026
 
 **A BBS set to ANSI stays ANSI**
