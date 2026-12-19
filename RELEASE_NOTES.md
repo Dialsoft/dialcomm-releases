@@ -5,6 +5,14 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.30 / Android 1.11.27 – December 19, 2026
+
+**RIPscrip: closer to the original RIPterm**
+- **Text blocks are spaced like RIPterm.** Paragraphs a BBS draws with RIPscrip text blocks now move down by the font's height plus 3 pixels a line, exactly as RIPterm 1.54 does. Before, the lines sat 3 pixels closer together, so a block looked tighter in DialComm than in RIPterm. Lines that would fall below the block are still left out.
+- **New setting: Send the command of a pre-selected button (like RIPterm).** RIPterm sends the command of a radio button or checkbox the moment a BBS draws it already selected. DialComm only shows such a button pressed, and that stays the standard behavior. Tick the new box in Setup → Terminal → RIPscrip graphics only for a BBS that expects RIPterm's way. It is off unless you turn it on, because a BBS that redraws its screen after every command (RipscoutBBS before 2.38.5, for one) would redraw over and over.
+
+---
+
 ## Windows, Mac and Linux 1.9.29 / Android 1.11.26 – December 18, 2026
 
 **UtherDial: corrected address**
