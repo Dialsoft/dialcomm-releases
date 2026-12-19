@@ -5,6 +5,15 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.27 / Android 1.11.24 – December 18, 2026
+
+**New in the Connection Directory: PhoneBBS**
+- PhoneBBS (phonebbs.com, port 4000), "the most powerful RIPscrip BBS software ever, for Android and Windows", is now in the directory. Its entry is set to RIPscrip, so it opens straight in RIPscrip graphics.
+- Existing installs get it once when they update. If you already have an entry for that address and port, it is left as it is.
+- "Jungle STS" is now called "Jungle STS12". Existing entries are renamed too, unless you already gave yours a different name.
+
+---
+
 ## Windows, Mac and Linux 1.9.26 / Android 1.11.23 – December 18, 2026
 
 **Android: the app starts properly again**
