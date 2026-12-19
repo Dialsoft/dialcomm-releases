@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.28",
-    "file": "DialComm-1.9.28-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.28/DialComm-1.9.28-Setup.exe",
-    "portableFile": "DialComm-1.9.28-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.28/DialComm-1.9.28-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.28",
-    "notes": "On Entry Info, the Statistics box and Call history were cut off at…\nCult of the Old School (uthernet.cultoftheoldschool.com, port…\nEntries for junglebbs.com port 23 still named \"Jungle\" (from older…"
+    "version": "1.9.29",
+    "file": "DialComm-1.9.29-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.29/DialComm-1.9.29-Setup.exe",
+    "portableFile": "DialComm-1.9.29-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.29/DialComm-1.9.29-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.29",
+    "notes": "The Ques DDial board added in 1.9.28 had the wrong address"
   },
   "mac": {
-    "version": "1.9.28",
-    "file": "DialComm-1.9.28-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.28/DialComm-1.9.28-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.28",
-    "notes": "On Entry Info, the Statistics box and Call history were cut off at…\nCult of the Old School (uthernet.cultoftheoldschool.com, port…\nEntries for junglebbs.com port 23 still named \"Jungle\" (from older…"
+    "version": "1.9.29",
+    "file": "DialComm-1.9.29-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.29/DialComm-1.9.29-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.29",
+    "notes": "The Ques DDial board added in 1.9.28 had the wrong address"
   },
   "linux": {
-    "version": "1.9.28",
-    "file": "DialComm-1.9.28-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.28/DialComm-1.9.28-Linux.AppImage",
-    "debFile": "DialComm-1.9.28-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.28/DialComm-1.9.28-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.28",
-    "notes": "On Entry Info, the Statistics box and Call history were cut off at…\nCult of the Old School (uthernet.cultoftheoldschool.com, port…\nEntries for junglebbs.com port 23 still named \"Jungle\" (from older…"
+    "version": "1.9.29",
+    "file": "DialComm-1.9.29-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.29/DialComm-1.9.29-Linux.AppImage",
+    "debFile": "DialComm-1.9.29-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.29/DialComm-1.9.29-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.29",
+    "notes": "The Ques DDial board added in 1.9.28 had the wrong address"
   },
   "android": {
-    "version": "1.11.25",
-    "file": "DialComm-1.11.25.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.25/DialComm-1.11.25.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.25",
-    "notes": "On Entry Info, the Statistics box and Call history were cut off at…\nCult of the Old School (uthernet.cultoftheoldschool.com, port…\nEntries for junglebbs.com port 23 still named \"Jungle\" (from older…"
+    "version": "1.11.26",
+    "file": "DialComm-1.11.26.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.26/DialComm-1.11.26.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.26",
+    "notes": "The Ques DDial board added in 1.9.28 had the wrong address"
   }
 }
