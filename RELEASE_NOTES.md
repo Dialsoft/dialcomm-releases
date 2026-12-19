@@ -5,6 +5,18 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.31 / Android 1.11.28 – December 19, 2026
+
+**RIPscrip: checked against the RIPscrip 1.54 reference and the original RIPterm's behavior**
+- **Screens draw as they arrive.** Each RIPscrip command is now carried out the moment it is received, as RIPterm does. Before, nothing was drawn until the whole line had arrived, so a BBS that sent part of a line and paused showed nothing.
+- **Long commands split over lines.** A command that ends in three (or any odd number of) backslashes now continues on the next line, as the specification says. Before, only a single backslash did.
+- **XOR drawing applies only where RIPscrip says.** Single dots, circles, ovals, arcs and pie slices are now always drawn normally, never in XOR mode. Lines, rectangles, polygons, curves and text still use it.
+- **8x8 text at the edge of a window.** A character that would cross the right or bottom edge of the drawing area is left out whole, as RIPterm does, instead of being cut in half.
+- **Icons.** An icon that would cross the right or bottom edge is not drawn at all, as the specification requires. Old pictures made before version 1.54, whose icon commands have a shorter layout, now find their icons. Icon files DialComm saves are now exactly the size RIPterm's are.
+- **Damaged commands are skipped.** A command with an impossible character in one of its numbers is now ignored, as RIPterm ignores it, instead of being drawn with a zero in its place.
+
+---
+
 ## Windows, Mac and Linux 1.9.30 / Android 1.11.27 – December 19, 2026
 
 **RIPscrip: closer to the original RIPterm**
