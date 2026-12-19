@@ -5,6 +5,19 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.28 / Android 1.11.25 – December 18, 2026
+
+**Connection Directory: Statistics can be reached again**
+- On Entry Info, the Statistics box and Call history were cut off at the bottom and couldn't be scrolled to, because the picture of the BBS's last screen made the page taller than the window. The page now scrolls when it doesn't fit, and Call history always keeps room for about six calls.
+
+**New in the Connection Directory: Cult of the Old School**
+- Cult of the Old School (uthernet.cultoftheoldschool.com, port 2300), a Ques DDial board, is now in the directory. Existing installs get it once when they update.
+
+**Jungle STS12**
+- Entries for junglebbs.com port 23 still named "Jungle" (from older versions) are now renamed "Jungle STS12" too. A name you typed yourself is left alone.
+
+---
+
 ## Windows, Mac and Linux 1.9.27 / Android 1.11.24 – December 18, 2026
 
 **New in the Connection Directory: PhoneBBS**
