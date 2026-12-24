@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.31",
-    "file": "DialComm-1.9.31-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.31/DialComm-1.9.31-Setup.exe",
-    "portableFile": "DialComm-1.9.31-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.31/DialComm-1.9.31-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.31",
-    "notes": "Screens draw as they arrive\nLong commands split over lines\nXOR drawing applies only where RIPscrip says\n8x8 text at the edge of a window\nIcons\nDamaged commands are skipped"
+    "version": "1.9.32",
+    "file": "DialComm-1.9.32-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Setup.exe",
+    "portableFile": "DialComm-1.9.32-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
+    "notes": "No more missing icons on The Major BBS / Worldgroup"
   },
   "mac": {
-    "version": "1.9.31",
-    "file": "DialComm-1.9.31-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.31/DialComm-1.9.31-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.31",
-    "notes": "Screens draw as they arrive\nLong commands split over lines\nXOR drawing applies only where RIPscrip says\n8x8 text at the edge of a window\nIcons\nDamaged commands are skipped"
+    "version": "1.9.32",
+    "file": "DialComm-1.9.32-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
+    "notes": "No more missing icons on The Major BBS / Worldgroup"
   },
   "linux": {
-    "version": "1.9.31",
-    "file": "DialComm-1.9.31-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.31/DialComm-1.9.31-Linux.AppImage",
-    "debFile": "DialComm-1.9.31-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.31/DialComm-1.9.31-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.31",
-    "notes": "Screens draw as they arrive\nLong commands split over lines\nXOR drawing applies only where RIPscrip says\n8x8 text at the edge of a window\nIcons\nDamaged commands are skipped"
+    "version": "1.9.32",
+    "file": "DialComm-1.9.32-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Linux.AppImage",
+    "debFile": "DialComm-1.9.32-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
+    "notes": "No more missing icons on The Major BBS / Worldgroup"
   },
   "android": {
-    "version": "1.11.28",
-    "file": "DialComm-1.11.28.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.28/DialComm-1.11.28.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.28",
-    "notes": "Screens draw as they arrive\nLong commands split over lines\nXOR drawing applies only where RIPscrip says\n8x8 text at the edge of a window\nIcons\nDamaged commands are skipped"
+    "version": "1.11.29",
+    "file": "DialComm-1.11.29.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.29/DialComm-1.11.29.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.29",
+    "notes": "No more missing icons on The Major BBS / Worldgroup"
   }
 }

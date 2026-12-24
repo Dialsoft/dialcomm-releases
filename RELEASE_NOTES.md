@@ -5,6 +5,13 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.32 / Android 1.11.29 – December 24, 2026
+
+**RIPscrip: the world map of Worldgroup boards is built in**
+- **No more missing icons on The Major BBS / Worldgroup.** The RIP main menu, e-mail, files, forums, polls and signup screens show a world map made of three icons (WORLD-1, WORLD-2 and WORLD-3) that the BBS expects every caller to have. DialComm now brings its own, newly drawn, so the map is there on the first call to any of these boards. Before, red boxes with the file names showed instead. Icons a BBS sends, or that you put in the Icons folder, still come first.
+
+---
+
 ## Windows, Mac and Linux 1.9.31 / Android 1.11.28 – December 19, 2026
 
 **RIPscrip: checked against the RIPscrip 1.54 reference and the original RIPterm's behavior**
