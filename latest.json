@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.34",
-    "file": "DialComm-1.9.34-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Setup.exe",
-    "portableFile": "DialComm-1.9.34-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
-    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
+    "version": "1.9.35",
+    "file": "DialComm-1.9.35-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.35/DialComm-1.9.35-Setup.exe",
+    "portableFile": "DialComm-1.9.35-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.35/DialComm-1.9.35-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.35",
+    "notes": "DialComm's RIP drawing was compared with 409 RIP pictures from the…\nFills behave like the original's, including its habit of giving up…\nCircles, ovals, arcs, pie slices, polygons and lines that run off…\nA filled shape drawn in color 0 no longer gets a black outline\nGraphics text in the standard 8x8 font uses RIPterm's own letters\nDrawings saved with blank lines or odd line ends no longer scroll…\nA RIP command with a number missing is skipped, as RIPterm did\nThe Amiga's own fonts replace the imitation"
   },
   "mac": {
-    "version": "1.9.34",
-    "file": "DialComm-1.9.34-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
-    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
+    "version": "1.9.35",
+    "file": "DialComm-1.9.35-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.35/DialComm-1.9.35-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.35",
+    "notes": "DialComm's RIP drawing was compared with 409 RIP pictures from the…\nFills behave like the original's, including its habit of giving up…\nCircles, ovals, arcs, pie slices, polygons and lines that run off…\nA filled shape drawn in color 0 no longer gets a black outline\nGraphics text in the standard 8x8 font uses RIPterm's own letters\nDrawings saved with blank lines or odd line ends no longer scroll…\nA RIP command with a number missing is skipped, as RIPterm did\nThe Amiga's own fonts replace the imitation"
   },
   "linux": {
-    "version": "1.9.34",
-    "file": "DialComm-1.9.34-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Linux.AppImage",
-    "debFile": "DialComm-1.9.34-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
-    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
+    "version": "1.9.35",
+    "file": "DialComm-1.9.35-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.35/DialComm-1.9.35-Linux.AppImage",
+    "debFile": "DialComm-1.9.35-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.35/DialComm-1.9.35-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.35",
+    "notes": "DialComm's RIP drawing was compared with 409 RIP pictures from the…\nFills behave like the original's, including its habit of giving up…\nCircles, ovals, arcs, pie slices, polygons and lines that run off…\nA filled shape drawn in color 0 no longer gets a black outline\nGraphics text in the standard 8x8 font uses RIPterm's own letters\nDrawings saved with blank lines or odd line ends no longer scroll…\nA RIP command with a number missing is skipped, as RIPterm did\nThe Amiga's own fonts replace the imitation"
   },
   "android": {
-    "version": "1.11.31",
-    "file": "DialComm-1.11.31.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.31/DialComm-1.11.31.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.31",
-    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
+    "version": "1.11.32",
+    "file": "DialComm-1.11.32.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.32/DialComm-1.11.32.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.32",
+    "notes": "DialComm's RIP drawing was compared with 409 RIP pictures from the…\nFills behave like the original's, including its habit of giving up…\nCircles, ovals, arcs, pie slices, polygons and lines that run off…\nA filled shape drawn in color 0 no longer gets a black outline\nGraphics text in the standard 8x8 font uses RIPterm's own letters\nDrawings saved with blank lines or odd line ends no longer scroll…\nA RIP command with a number missing is skipped, as RIPterm did\nThe Amiga's own fonts replace the imitation"
   }
 }

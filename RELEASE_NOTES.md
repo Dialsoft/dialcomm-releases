@@ -5,6 +5,31 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.35 / Android 1.11.32 – December 25, 2026
+
+**RIPscrip, dot for dot**
+- DialComm's RIP drawing was compared with 409 RIP pictures from the 1990s art scene and with SyncTERM, whose RIP engine was matched to the original RIPterm. Of the 208 pictures compared with SyncTERM, 177 now match to 99.9% or better. In 1.9.34 it was 21.
+- Fills behave like the original's, including its habit of giving up in very intricate places, which artists' work depended on.
+- Circles, ovals, arcs, pie slices, polygons and lines that run off the screen now light the same dots.
+- A filled shape drawn in color 0 no longer gets a black outline.
+- Graphics text in the standard 8x8 font uses RIPterm's own letters (a zero without a dot, for one).
+- Drawings saved with blank lines or odd line ends no longer scroll off the screen.
+- A RIP command with a number missing is skipped, as RIPterm did.
+
+**Real Amiga fonts**
+- The Amiga's own fonts replace the imitation: Topaz (both the Amiga 500's and the 1200's, plain and "+"), P0T-NOoDLE, MicroKnight, MicroKnight+ and mO'sOul.
+- Pick one in Setup or for a single BBS in the Connection Directory. An Amiga BBS then gets the Amiga's accented letters too. If you used "Amiga style", you now have Topaz.
+- Art files and BBSes that ask for one of these fonts by name get the right one.
+
+**The ANSI Art Viewer (Windows, Mac and Linux)**
+- Opens RIP drawings (.RIP), and Play draws them stroke by stroke at modem speed. When a drawing's curves were made for another program and paint would spill out, the viewer notices and draws it the way that holds together.
+- Choose the font yourself, for art that doesn't say which it needs: Amiga fonts, Russian and other code pages, or the 8x8 font of 80 x 50 screens.
+- Modern UTF-8 art is recognized, and its block, triangle and Braille characters are drawn exactly, without gaps. BBSes that use them benefit as well, on phones too.
+- Binary art without a label is recognized.
+- Of 500 ANSI pictures from the 16colo.rs archive, 480 now match the archive's own pictures.
+
+---
+
 ## Windows, Mac and Linux 1.9.34 / Android 1.11.31 – December 25, 2026
 
 **A new Windows installer**
