@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.33",
-    "file": "DialComm-1.9.33-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Setup.exe",
-    "portableFile": "DialComm-1.9.33-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
-    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
+    "version": "1.9.34",
+    "file": "DialComm-1.9.34-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Setup.exe",
+    "portableFile": "DialComm-1.9.34-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
+    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
   },
   "mac": {
-    "version": "1.9.33",
-    "file": "DialComm-1.9.33-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
-    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
+    "version": "1.9.34",
+    "file": "DialComm-1.9.34-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
+    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
   },
   "linux": {
-    "version": "1.9.33",
-    "file": "DialComm-1.9.33-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Linux.AppImage",
-    "debFile": "DialComm-1.9.33-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
-    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
+    "version": "1.9.34",
+    "file": "DialComm-1.9.34-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Linux.AppImage",
+    "debFile": "DialComm-1.9.34-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.34/DialComm-1.9.34-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.34",
+    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
   },
   "android": {
-    "version": "1.11.30",
-    "file": "DialComm-1.11.30.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.30/DialComm-1.11.30.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.30",
-    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
+    "version": "1.11.31",
+    "file": "DialComm-1.11.31.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.31/DialComm-1.11.31.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.31",
+    "notes": "The installer now looks like every other Dialsoft product's, with…\nNew installations are for everyone who uses the computer (Program…\nIf you already have DialComm, it is updated where it is, with no…\nThe uninstaller asks whether to delete your settings too\nTested with esctest, the tests xterm's maintainer uses\nNew\nDim, italic, crossed-out and double-underlined text show in the VT…\nAsking where the cursor is right after filling a line no longer…"
   }
 }

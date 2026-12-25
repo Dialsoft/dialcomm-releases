@@ -5,6 +5,25 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.34 / Android 1.11.31 – December 25, 2026
+
+**A new Windows installer**
+- The installer now looks like every other Dialsoft product's, with the animated Dialsoft logo, clear pages and progress with details.
+- New installations are for everyone who uses the computer (Program Files), and Windows asks for permission once. Without an administrator's password you can still install it just for yourself.
+- If you already have DialComm, it is updated where it is, with no permission needed, and keeps your settings and Connection Directory.
+- The uninstaller asks whether to delete your settings too. It never removes a file Setup didn't install.
+
+**Much closer to real terminals**
+- Tested with esctest, the tests xterm's maintainer uses: the xterm emulation passes 523 of 640 tests (133 before), VT220 passes 144 of the 214 that apply to it (91 before).
+- New: left and right margins (SyncTERM has them too), protected text that survives erasing, soft reset, xterm's reverse wrap, sideways scrolling inside a window, and complete answers when a program asks about modes, colors and attributes.
+- Dim, italic, crossed-out and double-underlined text show in the VT and Unix emulations.
+- Asking where the cursor is right after filling a line no longer changes where the next character goes.
+
+**Sturdier**
+- Damaged UTF-8 text could stop the screen from updating, and a code such as "scroll 99,999,999 lines" could freeze DialComm for many seconds. Both fixed. DialComm is now tested with thousands of rounds of random and damaged data in every emulation.
+
+---
+
 ## Windows, Mac and Linux 1.9.33 / Android 1.11.30 – December 25, 2026
 
 **ANSI music, done properly**
