@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.32",
-    "file": "DialComm-1.9.32-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Setup.exe",
-    "portableFile": "DialComm-1.9.32-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
-    "notes": "No more missing icons on The Major BBS / Worldgroup"
+    "version": "1.9.33",
+    "file": "DialComm-1.9.33-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Setup.exe",
+    "portableFile": "DialComm-1.9.33-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
+    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
   },
   "mac": {
-    "version": "1.9.32",
-    "file": "DialComm-1.9.32-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
-    "notes": "No more missing icons on The Major BBS / Worldgroup"
+    "version": "1.9.33",
+    "file": "DialComm-1.9.33-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
+    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
   },
   "linux": {
-    "version": "1.9.32",
-    "file": "DialComm-1.9.32-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Linux.AppImage",
-    "debFile": "DialComm-1.9.32-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.32/DialComm-1.9.32-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.32",
-    "notes": "No more missing icons on The Major BBS / Worldgroup"
+    "version": "1.9.33",
+    "file": "DialComm-1.9.33-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Linux.AppImage",
+    "debFile": "DialComm-1.9.33-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.33/DialComm-1.9.33-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.33",
+    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
   },
   "android": {
-    "version": "1.11.29",
-    "file": "DialComm-1.11.29.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.29/DialComm-1.11.29.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.29",
-    "notes": "No more missing icons on The Major BBS / Worldgroup"
+    "version": "1.11.30",
+    "file": "DialComm-1.11.30.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.30/DialComm-1.11.30.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.30",
+    "notes": "It's on\nThe right notes\nTunes sent in pieces\nEvery start code\nForeground music\nEight voices\nBBSes that ask when the music has ended (SyncTERM audio, channel 0)…\nHear again the tunes BBSes sent, open music files, and see any tune…"
   }
 }

@@ -5,6 +5,23 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.33 / Android 1.11.30 – December 25, 2026
+
+**ANSI music, done properly**
+- **It's on.** ANSI music used to be off until you found the switch. It is now on for everyone, once; if you turn it off it stays off.
+- **The right notes.** Tunes played two octaves too low, and tunes starting with MF or MB after ESC [ M got a wrong extra note in front. Pitch, dotted notes and lengths now follow BASIC and SyncTERM.
+- **Tunes sent in pieces.** Tempo, octave and note length carry over from one piece to the next, as in BASIC and SyncTERM.
+- **Every start code:** ESC [ M, ESC [ N and ESC [ |. BBSes can choose with CSI = n M, which no longer deletes a line. The sound codes of SMILE and TER play too, tunes can be up to 16,000 characters, and a missing Ctrl-N at the end is forgiven. The same goes for RIPscrip screens.
+- **Foreground music** (MF) holds the text until the tune ends, as it was meant to. Any key lets the text go on.
+- **Eight voices:** PC speaker, PC speaker in its case, AdLib-style piano, organ, brass and bells, home computer, and a soft flute, with volume and pitch. Setup has a new Sound & Music page.
+- BBSes that ask when the music has ended (SyncTERM audio, channel 0) get a real answer.
+
+**New: the Music Studio** (File → Music Studio…; Windows, Mac and Linux)
+- Hear again the tunes BBSes sent, open music files, and see any tune as a piano roll.
+- Write your own as text or on a small piano. Save as .ANS for a BBS to send, .WAV or text, or copy it as a line of C for a BBS module.
+
+---
+
 ## Windows, Mac and Linux 1.9.32 / Android 1.11.29 – December 24, 2026
 
 **RIPscrip: the world map of Worldgroup boards is built in**
