@@ -5,6 +5,16 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.36 – December 26, 2026
+
+**SSH logons with a two-factor code**
+- When a BBS asks for a code after the password (DIALSSH with DIAL2FA does), DialComm now asks you for it. Before, it answered every question with the saved password.
+- Take your time: the 20-second limit no longer runs while you type. A mistyped code can be typed again without a new call.
+- If the saved password isn't accepted, DialComm asks for the right one instead of sending the same one again.
+- A BBS's welcome message for SSH callers is shown, and a refused logon is explained in plain words.
+
+---
+
 ## Windows, Mac and Linux 1.9.35 / Android 1.11.32 – December 25, 2026
 
 **RIPscrip, dot for dot**
