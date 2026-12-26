@@ -5,6 +5,25 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.37 / Android 1.11.33 – December 26, 2026
+
+**Downloads that stood still**
+- Zmodem downloads stopped after the first 1 KB on BBSes that use the new version of the sz program (lrzsz 0.13, from fall 2026). Fixed, and tested against both the new and the old version.
+
+**BBS Lists: over 2,000 more systems**
+- The Telnet BBS Guide button is now **BBS Lists**, with two lists to pick from: the Telnet BBS Guide, and the IPTIA list of BBSes, MUDs and game servers from ipingthereforeiam.com. Search either one, call, or add a BBS to your directory.
+- DialComm downloads each list from its own site and keeps a copy for when you're offline. The IPTIA list is refreshed every week.
+- On the phone, both lists are at the bottom of the BBS list, and searching looks through them too.
+- RLogin systems from a list are now called with RLogin. Before, they were called with plain telnet.
+
+**PhoneBBS is the default BBS**
+- phonebbs.com is now first in the directory and the BBS that Connect offers. If you last picked another BBS, Connect still calls that one.
+
+**DialComm in your web browser**
+- DialComm now also runs at https://accessbbs.com with nothing to install, on Windows, Mac, Linux and phones. A free account keeps your directory and settings on every computer you use.
+
+---
+
 ## Windows, Mac and Linux 1.9.36 – December 26, 2026
 
 **SSH logons with a two-factor code**

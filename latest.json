@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.36",
-    "file": "DialComm-1.9.36-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.36/DialComm-1.9.36-Setup.exe",
-    "portableFile": "DialComm-1.9.36-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.36/DialComm-1.9.36-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.36",
-    "notes": "When a BBS asks for a code after the password (DIALSSH with DIAL2FA…\nTake your time\nIf the saved password isn't accepted, DialComm asks for the right…\nA BBS's welcome message for SSH callers is shown, and a refused…"
+    "version": "1.9.37",
+    "file": "DialComm-1.9.37-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Setup.exe",
+    "portableFile": "DialComm-1.9.37-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
+    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
   },
   "mac": {
-    "version": "1.9.36",
-    "file": "DialComm-1.9.36-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.36/DialComm-1.9.36-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.36",
-    "notes": "When a BBS asks for a code after the password (DIALSSH with DIAL2FA…\nTake your time\nIf the saved password isn't accepted, DialComm asks for the right…\nA BBS's welcome message for SSH callers is shown, and a refused…"
+    "version": "1.9.37",
+    "file": "DialComm-1.9.37-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
+    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
   },
   "linux": {
-    "version": "1.9.36",
-    "file": "DialComm-1.9.36-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.36/DialComm-1.9.36-Linux.AppImage",
-    "debFile": "DialComm-1.9.36-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.36/DialComm-1.9.36-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.36",
-    "notes": "When a BBS asks for a code after the password (DIALSSH with DIAL2FA…\nTake your time\nIf the saved password isn't accepted, DialComm asks for the right…\nA BBS's welcome message for SSH callers is shown, and a refused…"
+    "version": "1.9.37",
+    "file": "DialComm-1.9.37-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Linux.AppImage",
+    "debFile": "DialComm-1.9.37-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
+    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
   },
   "android": {
-    "version": "1.11.32",
-    "file": "DialComm-1.11.32.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.32/DialComm-1.11.32.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.32",
-    "notes": "When a BBS asks for a code after the password (DIALSSH with DIAL2FA…\nTake your time\nIf the saved password isn't accepted, DialComm asks for the right…\nA BBS's welcome message for SSH callers is shown, and a refused…"
+    "version": "1.11.33",
+    "file": "DialComm-1.11.33.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.33/DialComm-1.11.33.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.33",
+    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
   }
 }
