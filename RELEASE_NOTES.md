@@ -5,6 +5,19 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.38 / Android 1.11.34 – December 26, 2026
+
+**A bigger BBS screen**
+- The ribbon has a **Roll Up** button at its right end. It rolls the ribbon up to just its tabs, so the BBS screen gets bigger. Click a tab to use its buttons for a moment, or click **Show Ribbon** to bring them back. DialComm remembers your choice. Ctrl+F1 and double-clicking a tab still do the same.
+- At accessbbs.com the account button covered that button, so it couldn't be seen. Fixed.
+
+**Quick Dial**
+- You can now pick the emulation. **Automatic** uses the one in Setup and switches to RIPscrip when the BBS offers it; any other choice stays put for the call.
+- **Recent** lists the addresses you called before, with how you called them and when. Click one to fill in its settings, double-click it to call, or remove it with the ×. Setup → Window sets how many it keeps (15 to start with). Passwords are never kept in the list.
+- If the address is in your Connection Directory, its emulation is picked for you.
+
+---
+
 ## Windows, Mac and Linux 1.9.37 / Android 1.11.33 – December 26, 2026
 
 **Downloads that stood still**

@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.37",
-    "file": "DialComm-1.9.37-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Setup.exe",
-    "portableFile": "DialComm-1.9.37-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
-    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
+    "version": "1.9.38",
+    "file": "DialComm-1.9.38-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Setup.exe",
+    "portableFile": "DialComm-1.9.38-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
+    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
   },
   "mac": {
-    "version": "1.9.37",
-    "file": "DialComm-1.9.37-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
-    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
+    "version": "1.9.38",
+    "file": "DialComm-1.9.38-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
+    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
   },
   "linux": {
-    "version": "1.9.37",
-    "file": "DialComm-1.9.37-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Linux.AppImage",
-    "debFile": "DialComm-1.9.37-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.37/DialComm-1.9.37-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.37",
-    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
+    "version": "1.9.38",
+    "file": "DialComm-1.9.38-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Linux.AppImage",
+    "debFile": "DialComm-1.9.38-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
+    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
   },
   "android": {
-    "version": "1.11.33",
-    "file": "DialComm-1.11.33.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.33/DialComm-1.11.33.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.33",
-    "notes": "Zmodem downloads stopped after the first 1 KB on BBSes that use the…\nThe Telnet BBS Guide button is now BBS Lists, with two lists to…\nDialComm downloads each list from its own site and keeps a copy for…\nOn the phone, both lists are at the bottom of the BBS list, and…\nRLogin systems from a list are now called with RLogin\nphonebbs.com is now first in the directory and the BBS that Connect…\nDialComm now also runs at https"
+    "version": "1.11.34",
+    "file": "DialComm-1.11.34.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.34/DialComm-1.11.34.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.34",
+    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
   }
 }
