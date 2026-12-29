@@ -5,6 +5,21 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.39 / Android 1.11.35 – December 28, 2026
+
+**PhoneBBS**
+- PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory and opens in RIPscrip. If it was missing it is added again, and an entry that had no emulation of its own gets RIPscrip. An emulation you picked for it yourself stays.
+
+**Quick Dial**
+- Type a BBS from your directory without its port, such as `phonebbs.com`, and DialComm fills in the right port and emulation.
+- A new address no longer keeps the port and emulation of your last call.
+
+**accessbbs.com**
+- DialComm opens straight away, without a sign-in page. The button at the top right is for creating a free account or signing in.
+- Tablets: tap the BBS screen to open the on-screen keyboard. A row of extra keys has Esc, Tab, Ctrl, the arrows, the function keys and Paste, and the BBS screen is enlarged above the keyboard while you type.
+
+---
+
 ## Windows, Mac and Linux 1.9.38 / Android 1.11.34 – December 26, 2026
 
 **A bigger BBS screen**

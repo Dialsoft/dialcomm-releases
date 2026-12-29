@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.38",
-    "file": "DialComm-1.9.38-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Setup.exe",
-    "portableFile": "DialComm-1.9.38-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
-    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
+    "version": "1.9.39",
+    "file": "DialComm-1.9.39-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Setup.exe",
+    "portableFile": "DialComm-1.9.39-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
+    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
   },
   "mac": {
-    "version": "1.9.38",
-    "file": "DialComm-1.9.38-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
-    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
+    "version": "1.9.39",
+    "file": "DialComm-1.9.39-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
+    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
   },
   "linux": {
-    "version": "1.9.38",
-    "file": "DialComm-1.9.38-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Linux.AppImage",
-    "debFile": "DialComm-1.9.38-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.38/DialComm-1.9.38-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.38",
-    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
+    "version": "1.9.39",
+    "file": "DialComm-1.9.39-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Linux.AppImage",
+    "debFile": "DialComm-1.9.39-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
+    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
   },
   "android": {
-    "version": "1.11.34",
-    "file": "DialComm-1.11.34.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.34/DialComm-1.11.34.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.34",
-    "notes": "The ribbon has a Roll Up button at its right end\nAt accessbbs.com the account button covered that button, so it…\nYou can now pick the emulation\nRecent\nIf the address is in your Connection Directory, its emulation is…"
+    "version": "1.11.35",
+    "file": "DialComm-1.11.35.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.35/DialComm-1.11.35.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.35",
+    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
   }
 }
