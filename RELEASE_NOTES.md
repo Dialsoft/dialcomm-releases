@@ -5,6 +5,16 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.41 / Android 1.11.37 – December 29, 2026
+
+**PRISM HD and other SyncTERM 2.0 door games**
+- DialComm supports everything the door game ANetPRISM asks for in its best mode, **PRISM HD**: picture gems, 24-bit color, the mouse, sound effects and now its music.
+- New: **MIDI music**. Door games written for SyncTERM 2.0 send their background music as MIDI files, and DialComm plays them with its own FM instruments (all 16 General MIDI instrument families and drums). Nothing has to be installed. Setup → **Sound & Music** has a switch and a volume for it.
+- Games can fade their music, change its volume, and ask whether it is still playing.
+- Games that keep their cached files in folders of their own can now list them, so they don't send them again on every call.
+
+---
+
 ## Windows, Mac and Linux 1.9.40 / Android 1.11.36 – December 29, 2026
 
 **RIPscrip or ANSI: the same on every call**

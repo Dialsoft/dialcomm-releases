@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.40",
-    "file": "DialComm-1.9.40-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Setup.exe",
-    "portableFile": "DialComm-1.9.40-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
-    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
+    "version": "1.9.41",
+    "file": "DialComm-1.9.41-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Setup.exe",
+    "portableFile": "DialComm-1.9.41-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
+    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
   },
   "mac": {
-    "version": "1.9.40",
-    "file": "DialComm-1.9.40-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
-    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
+    "version": "1.9.41",
+    "file": "DialComm-1.9.41-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
+    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
   },
   "linux": {
-    "version": "1.9.40",
-    "file": "DialComm-1.9.40-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Linux.AppImage",
-    "debFile": "DialComm-1.9.40-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
-    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
+    "version": "1.9.41",
+    "file": "DialComm-1.9.41-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux.AppImage",
+    "debFile": "DialComm-1.9.41-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
+    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
   },
   "android": {
-    "version": "1.11.36",
-    "file": "DialComm-1.11.36.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.36/DialComm-1.11.36.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.36",
-    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
+    "version": "1.11.37",
+    "file": "DialComm-1.11.37.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.37/DialComm-1.11.37.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.37",
+    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
   }
 }
