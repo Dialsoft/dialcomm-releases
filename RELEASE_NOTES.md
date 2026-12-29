@@ -5,6 +5,21 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.40 / Android 1.11.36 – December 29, 2026
+
+**RIPscrip or ANSI: the same on every call**
+- DialComm now switches to its RIPscrip screen when a BBS really sends RIPscrip, not when it only asks whether you have it. Many boards (every Synchronet board, for one) ask everybody and then send plain ANSI, which ended up on the RIPscrip screen: 43 lines in small letters.
+- Changing the emulation during a call now counts for that call only. Before, looking at a board in ANSI once kept it in ANSI for good. To keep a choice, click the emulation at the bottom and pick **Always ... for this BBS**. **Automatic** there puts a board back to normal.
+- If a board can do RIPscrip but its Directory entry is set to another emulation, the status line says so.
+- The answer to a board's RIPscrip question always goes out at once, also while text is slowed down by a modem speed or held by a sound. Boards wait only 2 or 3 seconds for it and otherwise send ANSI.
+- RIPscrip that a board sends without asking first is recognized too.
+- On the RIPscrip screen, DialComm answers a board that asks what kind of terminal it is (device attributes).
+
+**Terminal type**
+- SSH calls now report the terminal type of the emulation you use (for example xterm-256color with xterm). Before, they always said "ansi".
+
+---
+
 ## Windows, Mac and Linux 1.9.39 / Android 1.11.35 – December 28, 2026
 
 **PhoneBBS**

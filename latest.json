@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.39",
-    "file": "DialComm-1.9.39-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Setup.exe",
-    "portableFile": "DialComm-1.9.39-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
-    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
+    "version": "1.9.40",
+    "file": "DialComm-1.9.40-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Setup.exe",
+    "portableFile": "DialComm-1.9.40-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
+    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
   },
   "mac": {
-    "version": "1.9.39",
-    "file": "DialComm-1.9.39-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
-    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
+    "version": "1.9.40",
+    "file": "DialComm-1.9.40-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
+    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
   },
   "linux": {
-    "version": "1.9.39",
-    "file": "DialComm-1.9.39-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Linux.AppImage",
-    "debFile": "DialComm-1.9.39-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.39/DialComm-1.9.39-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.39",
-    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
+    "version": "1.9.40",
+    "file": "DialComm-1.9.40-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Linux.AppImage",
+    "debFile": "DialComm-1.9.40-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.40/DialComm-1.9.40-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.40",
+    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
   },
   "android": {
-    "version": "1.11.35",
-    "file": "DialComm-1.11.35.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.35/DialComm-1.11.35.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.35",
-    "notes": "PhoneBBS (phonebbs.com, port 4000) is in every Connection Directory…\nType a BBS from your directory without its port, such as…\nA new address no longer keeps the port and emulation of your last call\nDialComm opens straight away, without a sign-in page\nTablets"
+    "version": "1.11.36",
+    "file": "DialComm-1.11.36.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.36/DialComm-1.11.36.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.36",
+    "notes": "DialComm now switches to its RIPscrip screen when a BBS really…\nChanging the emulation during a call now counts for that call only\nIf a board can do RIPscrip but its Directory entry is set to…\nThe answer to a board's RIPscrip question always goes out at once,…\nRIPscrip that a board sends without asking first is recognized too\nOn the RIPscrip screen, DialComm answers a board that asks what…\nSSH calls now report the terminal type of the emulation you use…"
   }
 }
