@@ -1,35 +1,35 @@
 {
   "page": "https://github.com/Dialsoft/dialcomm-releases",
   "windows": {
-    "version": "1.9.41",
-    "file": "DialComm-1.9.41-Setup.exe",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Setup.exe",
-    "portableFile": "DialComm-1.9.41-Portable.exe",
-    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Portable.exe",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
-    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
+    "version": "1.9.43",
+    "file": "DialComm-1.9.43-Setup.exe",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Setup.exe",
+    "portableFile": "DialComm-1.9.43-Portable.exe",
+    "portableUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Portable.exe",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.43",
+    "notes": "Fixed\nDialComm no longer sends everything at once. It respects the buffer…\nNew in Setup → Data → Transfer Protocol\nQuick Dial can dial a phone number\nNew\nNew\nA new dial-up entry starts with the right settings for a modem\nNew under Advanced Options"
   },
   "mac": {
-    "version": "1.9.41",
-    "file": "DialComm-1.9.41-Mac.dmg",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Mac.dmg",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
-    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
+    "version": "1.9.43",
+    "file": "DialComm-1.9.43-Mac.dmg",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Mac.dmg",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.43",
+    "notes": "Fixed\nDialComm no longer sends everything at once. It respects the buffer…\nNew in Setup → Data → Transfer Protocol\nQuick Dial can dial a phone number\nNew\nNew\nA new dial-up entry starts with the right settings for a modem\nNew under Advanced Options"
   },
   "linux": {
-    "version": "1.9.41",
-    "file": "DialComm-1.9.41-Linux.AppImage",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux.AppImage",
-    "debFile": "DialComm-1.9.41-Linux-amd64.deb",
-    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux-amd64.deb",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.41",
-    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
+    "version": "1.9.43",
+    "file": "DialComm-1.9.43-Linux.AppImage",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Linux.AppImage",
+    "debFile": "DialComm-1.9.43-Linux-amd64.deb",
+    "debUrl": "https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Linux-amd64.deb",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/windows-1.9.43",
+    "notes": "Fixed\nDialComm no longer sends everything at once. It respects the buffer…\nNew in Setup → Data → Transfer Protocol\nQuick Dial can dial a phone number\nNew\nNew\nA new dial-up entry starts with the right settings for a modem\nNew under Advanced Options"
   },
   "android": {
-    "version": "1.11.37",
-    "file": "DialComm-1.11.37.apk",
-    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.37/DialComm-1.11.37.apk",
-    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.37",
-    "notes": "DialComm supports everything the door game ANetPRISM asks for in…\nNew\nGames can fade their music, change its volume, and ask whether it…\nGames that keep their cached files in folders of their own can now…"
+    "version": "1.11.39",
+    "file": "DialComm-1.11.39.apk",
+    "url": "https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.39/DialComm-1.11.39.apk",
+    "page": "https://github.com/Dialsoft/dialcomm-releases/releases/tag/android-1.11.39",
+    "notes": "Fixed\nDialComm no longer sends everything at once. It respects the buffer…\nNew in Setup → Data → Transfer Protocol\nQuick Dial can dial a phone number\nNew\nNew\nA new dial-up entry starts with the right settings for a modem\nNew under Advanced Options"
   }
 }

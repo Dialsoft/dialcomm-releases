@@ -8,7 +8,9 @@ DialComm calls the bulletin board systems still running today over the internet 
 - ANSI art with 256-colour and true colour, iCE colours and the classic PC fonts
 - An ANSI Art Viewer for .ANS, .ICE, .BIN, .XB, .ADF, .IDF, .TND and more, with modem-speed playback
 - RIPscrip graphics, PETSCII (Commodore 64), ATASCII (Atari), Viewdata, BBC Mode 7 and Atari ST
-- Zmodem, Ymodem and Xmodem file transfers
+- Zmodem (goes on with downloads that broke off), Ymodem, Ymodem-G, Xmodem, Kermit, Super Kermit and Punter (Commodore 64) file transfers
+- Dial-up with a real modem (Windows, Mac, Linux): line speed automatic or from 110 and 300 up to V.92
+- PRISM HD door games with their MIDI music
 - Tabs: be on several BBSes at the same time
 - Telnet, Secure Telnet (TLS), SSH and RLogin; VT100/VT220, xterm, Linux console, SCO ANSI, Wyse and TeleVideo emulations
 - Runs on Windows, Mac (Apple Silicon and Intel), Linux and Android
@@ -21,12 +23,12 @@ DialComm calls the bulletin board systems still running today over the internet 
 
 | | Version | File |
 |---|---|---|
-| **Windows** (10 and 11): installer, recommended | 1.9.41 | [DialComm-1.9.41-Setup.exe](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Setup.exe) |
-| **Windows**: portable, no install (for USB sticks; slower to start) | 1.9.41 | [DialComm-1.9.41-Portable.exe](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Portable.exe) |
-| **Mac** (macOS 12 or later; Apple Silicon and Intel) | 1.9.41 | [DialComm-1.9.41-Mac.dmg](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Mac.dmg) |
-| **Linux** (64-bit PC): AppImage, runs on any Linux | 1.9.41 | [DialComm-1.9.41-Linux.AppImage](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux.AppImage) |
-| **Linux**: .deb package for Ubuntu, Debian, Mint, Pop!_OS... | 1.9.41 | [DialComm-1.9.41-Linux-amd64.deb](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.41/DialComm-1.9.41-Linux-amd64.deb) |
-| **Android** | 1.11.37 | [DialComm-1.11.37.apk](https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.37/DialComm-1.11.37.apk) |
+| **Windows** (10 and 11): installer, recommended | 1.9.43 | [DialComm-1.9.43-Setup.exe](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Setup.exe) |
+| **Windows**: portable, no install (for USB sticks; slower to start) | 1.9.43 | [DialComm-1.9.43-Portable.exe](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Portable.exe) |
+| **Mac** (macOS 12 or later; Apple Silicon and Intel) | 1.9.43 | [DialComm-1.9.43-Mac.dmg](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Mac.dmg) |
+| **Linux** (64-bit PC): AppImage, runs on any Linux | 1.9.43 | [DialComm-1.9.43-Linux.AppImage](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Linux.AppImage) |
+| **Linux**: .deb package for Ubuntu, Debian, Mint, Pop!_OS... | 1.9.43 | [DialComm-1.9.43-Linux-amd64.deb](https://github.com/Dialsoft/dialcomm-releases/releases/download/windows-1.9.43/DialComm-1.9.43-Linux-amd64.deb) |
+| **Android** | 1.11.39 | [DialComm-1.11.39.apk](https://github.com/Dialsoft/dialcomm-releases/releases/download/android-1.11.39/DialComm-1.11.39.apk) |
 
 **Windows:** download the **Setup** file and run it. It installs DialComm for you (no administrator rights needed), adds Start menu and desktop shortcuts, and opens it; after that DialComm starts in a second or two. The **portable** file needs no installing and runs from anywhere, such as a USB stick, but it unpacks itself each time, so it takes 15–20 seconds to open. Windows may warn that it doesn't recognise the program; click *More info* → *Run anyway*.
 
@@ -37,6 +39,8 @@ DialComm calls the bulletin board systems still running today over the internet 
 **Android:** open the .apk on your phone. Android asks you to allow installs from your browser the first time.
 
 DialComm checks for new versions by itself (Help → Check for Updates).
+
+**The guide:** [dialsoft.com/dialcomm/manual](https://dialsoft.com/dialcomm/manual/)
 
 **What's new, how DialComm is made and the standards it follows:** see the [Release Notes](RELEASE_NOTES.md).
 

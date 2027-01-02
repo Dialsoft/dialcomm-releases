@@ -5,6 +5,44 @@ The Windows and Android versions share one terminal engine, so their version num
 
 ---
 
+## Windows, Mac and Linux 1.9.43 / Android 1.11.39 – January 1, 2027
+
+**Zmodem uploads that the BBS can keep up with**
+- Fixed: uploads to a Major BBS stopped after a few KB with "Unhandled header: ZRPOS". When the BBS misses something, DialComm now goes back to the place it asks for and sends on from there, as often as needed.
+- DialComm no longer sends everything at once. It respects the buffer size the BBS gives, sends blocks of the standard 1 KB (before: 8 KB), starts gently, speeds up while all goes well and slows down when something gets lost.
+- New in Setup → Data → Transfer Protocol: how fast to send Zmodem uploads (as fast as the BBS can take, careful, full speed), and how many times to try again at the same place.
+
+**Dial-up with a real modem** (Windows, Mac and Linux)
+- Quick Dial can dial a phone number: pick **Modem (phone number)** under Connect using. The Connection Directory's Data tab keeps your numbers.
+- New: choose the **line speed**: automatic, 110, 300, 1200, 2400, 4800, 9600, 14400, 28800, 33600, or 56K (V.90 and V.92). DialComm knows the commands of Conexant/Rockwell-type, MultiTech and U.S. Robotics modems, and tells you if a modem can't be set.
+- New: **Check** asks your modem what it is and which speeds it can do.
+- A new dial-up entry starts with the right settings for a modem (115200, hardware flow control, ANSI).
+- New under Advanced Options: outside line, call waiting off, speaker volume, and the port following the speed of the call for very old modems. Port speeds 110, 150, 600, 14400 and 28800 were added.
+- The status line shows what the modems agreed on, and file transfers allow for the speed of the line.
+- Tested with simulated modems only, not yet with a real modem on a phone line. Please tell us how yours does.
+
+**Punter, for Commodore 64 and 128 boards**
+- Upload and download with Punter (also called New Punter or C1). Tested between two copies of DialComm, also over bad lines, but not yet with a real Commodore board.
+
+**Documentation**
+- Help (F1) covers dial-up, Punter and the other new transfers, and there is a complete guide at dialsoft.com/dialcomm/manual.
+
+---
+
+## Windows, Mac and Linux 1.9.42 / Android 1.11.38 – January 1, 2027
+
+**Every file transfer method on a Major BBS or Worldgroup menu**
+- **Downloads that broke off go on where they stopped.** If the call drops or you cancel a Zmodem download, DialComm keeps what has arrived. Download the same file from the same BBS again (Z, or ZR "resume after abort") and it continues. The last 2 KB are checked first, so a file that has changed on the BBS is never mixed up with the old one.
+- **Kermit and Super Kermit**, both directions, with long packets and sliding windows. Downloads start by themselves, like Zmodem's.
+- **Ymodem-G**, the fast Ymodem for lines without errors, both directions.
+- **Xmodem-Checksum** is a choice of its own now and starts at once instead of after 15 seconds.
+- A file is called NAME.part until it is complete, so everything in your Download folder is a whole file.
+- New in Setup → Data → Transfer Protocol: start Kermit downloads automatically, go on with downloads that broke off, and how many days to keep unfinished files.
+- Fixed: a Zmodem upload failed if the BBS asked to go on with an earlier one.
+- Fixed: a cancelled Zmodem transfer could be reported as complete.
+
+---
+
 ## Windows, Mac and Linux 1.9.41 / Android 1.11.37 – December 29, 2026
 
 **PRISM HD and other SyncTERM 2.0 door games**
